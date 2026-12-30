@@ -1,5 +1,11 @@
 # @portone/cli
 
+## 0.2.1
+
+### Patch Changes
+
+- 5582b3b: npx 실행 시 portone 명령이 시작되지 않는 문제를 수정했습니다.
+
 ## 0.2.0
 
 ### Minor Changes
